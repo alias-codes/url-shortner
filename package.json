@@ -1,0 +1,23 @@
+{
+  "name": "url_shortner",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/alias-codes/url-shortner#readme",
+  "bugs": {
+    "url": "https://github.com/alias-codes/url-shortner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alias-codes/url-shortner.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
